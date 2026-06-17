@@ -1,0 +1,5 @@
+torch>=2.1,<2.13
+numpy>=1.26
+dynaconf>=3.2
+clize>=5.0
+pyyaml>=6.0

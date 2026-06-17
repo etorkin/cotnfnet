@@ -1,0 +1,7 @@
+model: cotnfnet
+data: round4
+train: default
+overrides:
+  train:
+    lambda_severity: 0.5
+    lambda_decline: 0.5

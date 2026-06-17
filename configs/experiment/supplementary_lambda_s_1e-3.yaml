@@ -1,0 +1,6 @@
+model: cotnfnet
+data: round4
+train: default
+overrides:
+  train:
+    lambda_sparsity: 0.001

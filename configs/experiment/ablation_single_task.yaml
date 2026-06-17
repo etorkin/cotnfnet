@@ -1,0 +1,7 @@
+model: cotnfnet
+data: round4
+train: default
+overrides:
+  model:
+    heads:
+      multitask: false

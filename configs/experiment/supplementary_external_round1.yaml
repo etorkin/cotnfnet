@@ -1,0 +1,4 @@
+model: cotnfnet
+data: round1
+train: default
+overrides: {}

@@ -1,0 +1,11 @@
+default:
+  seed: 42
+  device: auto
+  amp: false
+  out_dir: runs
+  log_level: INFO
+  experiment_root: configs/experiment
+  component_roots:
+    model: configs/model
+    data: configs/data
+    train: configs/train

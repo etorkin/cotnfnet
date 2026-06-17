@@ -1,0 +1,6 @@
+model: cotnfnet
+data: round4
+train: default
+overrides:
+  data:
+    missing_rate: 0.2

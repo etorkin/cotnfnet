@@ -1,0 +1,27 @@
+latent_dim: 64
+static:
+  hidden_dim: 128
+sequence:
+  gru_hidden: 32
+  attention_dim: 64
+fuzzy:
+  stage_dim: 27
+  stages:
+    - name: exposure
+      input_groups: 5
+      fuzzy_sets: 3
+      max_rules: 30
+    - name: susceptibility
+      input_groups: 4
+      fuzzy_sets: 3
+      max_rules: 25
+    - name: integration
+      input_groups: 3
+      fuzzy_sets: 4
+      max_rules: 20
+heads:
+  severity_classes: 4
+  multitask: true
+flat_tsk: false
+use_sequence: true
+prune_threshold: 0.001

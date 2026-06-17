@@ -1,0 +1,9 @@
+model: cotnfnet
+data: round4
+train: default
+overrides:
+  model:
+    fuzzy:
+      stages:
+        - {name: susceptibility, input_groups: 4, fuzzy_sets: 3, max_rules: 25}
+        - {name: integration, input_groups: 3, fuzzy_sets: 4, max_rules: 20}

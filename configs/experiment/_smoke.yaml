@@ -1,0 +1,11 @@
+model: cotnfnet
+data: round4
+train: default
+overrides:
+  data:
+    n_samples: 96
+    max_timepoints: 3
+  train:
+    batch_size: 16
+    epochs: 1
+    bootstrap_samples: 64

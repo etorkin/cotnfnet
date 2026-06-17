@@ -1,0 +1,13 @@
+cohort: round1
+n_samples: 4064
+static_features: 15
+max_timepoints: 2
+onset_prevalence: 0.332
+severity_fractions: [0.668, 0.179, 0.104, 0.049]
+mean_age: 41.7
+sd_age: 11.8
+mean_dust_index: 89.3
+sd_dust_index: 54.1
+split: [0.0, 0.0, 1.0]
+missing_rate: 0.0
+source_url: https://www.cdc.gov/niosh/data/datasets/1002/default.html
